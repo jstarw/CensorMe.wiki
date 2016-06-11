@@ -1,3 +1,13 @@
+## Request
+```json
+data: {
+    websiteUrl: "websiteUrl",
+    concepts: [],
+    words: []
+}
+```
+
+## Response 
 ```json
 {
 	success: true,

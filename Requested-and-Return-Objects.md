@@ -1,7 +1,7 @@
 ## Request
 ```json
 data: {
-    websiteUrl: "websiteUrl",
+    url: "websiteUrl",
     concepts: [],
     words: []
 }

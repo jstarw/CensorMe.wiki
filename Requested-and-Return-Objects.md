@@ -2,8 +2,7 @@
 ```json
 data: {
     url: "websiteUrl",
-    concepts: [],
-    words: []
+    concepts: [{"filterName" : penalizeValue}]
 }
 ```
 
